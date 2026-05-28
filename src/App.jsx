@@ -42,7 +42,7 @@ function App(){
   <div className="min-h-screen bg-gray-100 flex item-center justify-center p-6">
     <div className="bg-white shadow-2xl rounded-3xl p-8 w-full max-w-lg">
     <h1 className="text-3xl" font-bold text-center mb-6>
-      Expense Tracker
+      የወጪ መከታተያ
     </h1>
     
     {/* input */}
@@ -50,14 +50,14 @@ function App(){
     <div className="space-y-4 mb-6">
       <input  
       type="text"
-      placeholder="Expense Title"
+      placeholder="የወጪ ርዕስ"
       value={title}
       onChange={(e)=> setTitle(e.target.value)}
       className="w-full border p-3 rounded-x1 outline-none focus:ring-2 focus:ring-blue-400"
       />
       <input
   type="number"
-  placeholder="Amount"
+  placeholder="የገንዘብ መጠን"
   value={amount}
   onChange={(e) => setAmount(e.target.value)}
   className="w-full border p-3 rounded-xl outline-none focus:ring-2 focus:ring-blue-400"
@@ -66,7 +66,7 @@ function App(){
      onClick={addExpense}
      className="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-xl transition"
      >
-     Add Expense
+     አስገባ
      </button>
     </div>
     {/* total */}
@@ -80,7 +80,7 @@ function App(){
       <div className="space-y-3">
         {expenses.length === 0 ?(
           <p className="text-gray-500 text-center">
-                No Expenses add yet.
+                ያስገቡት ዳታ የለም !!
           </p>
         ):(
           expenses.map((expenses)=>(
